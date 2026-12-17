@@ -9,6 +9,7 @@ Qué hace:
 Modelo: 
 Con inercia J , fricción viscosa b , constante del motor K , resistencia R e inductancia L : 
 G(s) = K / ((J·s + b)(L·s + R) + K²)
+
 Parámetros usados : J = 0.01 , b = 0.1 , K = 0.01 , R = 1 , L = 0.5 . 
 
 Cómo ejecutarlo: 
@@ -20,7 +21,9 @@ Resultados:
 Respuesta al escalón 
 Regulador    Valor final      Sobreoscilación       T. establecimiento     T. subida                             
 P               0.909            24.9 %                  0.567 s            0.099 s
+
 PI              1.000            30.5 %                  0.774 s            0.099 s
+
 PID             1.000             1.0 %                  0.257 s            0.132 s
 
 (Ganancias usadas: Kp = 100 , Ki = 200 , Kd = 10 .)
