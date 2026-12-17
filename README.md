@@ -21,12 +21,13 @@ Resultados:
 
 Respuesta al escalón 
 
-Regulador            Valor final          Sobreoscilación       T. establecimiento     T. subida                             
-P                      0.909                  24.9 %                  0.567 s            0.099 s
+Regulador       |     Valor final          Sobreoscilación       T. establecimiento     T. subida   
 
-PI                     1.000                  30.5 %                  0.774 s            0.099 s
+P               |     0.909                  24.9 %                  0.567 s            0.099 s
 
-PID                    1.000                   1.0 %                  0.257 s            0.132 s
+PI              |       1.000                  30.5 %                  0.774 s            0.099 s
+
+PID             |        1.000                   1.0 %                  0.257 s            0.132 s
 
 (Ganancias usadas: Kp = 100 , Ki = 200 , Kd = 10 .)
 
