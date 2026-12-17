@@ -1,5 +1,6 @@
 # dc-motor-pid-control
 Proyecto de control en MATLAB: modelado de un motor DC y comparación de reguladores P, PI y PID mediante la respuesta al escalón.
+
 Qué hace:
 - Define el modelo del motor (tensión de entrada → velocidad angular) como función de transferencia. 
 - Diseña tres reguladores (P, PI y PID) con realimentación unitaria.
